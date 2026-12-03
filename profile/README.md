@@ -12,7 +12,7 @@ LineageMark automates SBOM ingestion, continuous vulnerability monitoring, VEX t
 - **ENISA Reporting Workflows:** Built-in 24h / 72h / 14d incident countdowns, structured report drafts, SLA alerts, and RFC 9116 `security.txt` / Public Trust Pages.
 
 ### Links & Free Tools
-- **Platform:** [lineagemark.eu](https://lineagemark.eu)
-- **Documentation:** [lineagemark.eu/docs](https://lineagemark.eu/docs)
-- **Free CRA Diagnostic Tools:** [lineagemark.eu/tools](https://lineagemark.eu/tools)
-- **Contact & Disclosures:** [lineagemark.eu/contact](https://lineagemark.eu/contact)
+- **Platform:** [www.lineagemark.eu](https://www.lineagemark.eu)
+- **Documentation:** [www.lineagemark.eu/docs](https://www.lineagemark.eu/docs)
+- **Free CRA Diagnostic Tools:** [www.lineagemark.eu/tools](https://www.lineagemark.eu/tools)
+- **Contact & Disclosures:** [www.lineagemark.eu/contact](https://www.lineagemark.eu/contact)
